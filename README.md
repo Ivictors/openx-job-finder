@@ -263,3 +263,16 @@ Victor Marques de Oliveira
 
 - GitHub: [Ivictors](https://github.com/Ivictors)
 - LinkedIn: [vi-marques](https://linkedin.com/in/vi-marques)
+
+## Padrão de documentação e configuração
+
+Este repositório existe para automatizar a busca e filtragem de vagas de tecnologia. O README acima apresenta o escopo, a arquitetura e as tecnologias específicas do projeto; esta seção padroniza o ponto de entrada para quem deseja reproduzi-lo localmente.
+
+### Clonar e configurar
+
+~~~powershell
+git clone https://github.com/Ivictors/openx-job-finder.git
+cd openx-job-finder
+~~~
+
+Consulte os pré-requisitos e comandos de execução descritos neste README antes de iniciar. Use variáveis de ambiente, arquivos locais ignorados pelo Git e serviços de desenvolvimento para credenciais; não substitua placeholders por segredos no README e não versione chaves, tokens ou senhas.
